@@ -4,7 +4,11 @@ Welcome to the wrestic-bkp wiki!
 ### Changelog
 Use [hallmark](https://github.com/vweevers/hallmark) to generate a new changelog entry
 ```bash
-hallmark cc minor
+# New minor version
+hallmark cc add minor
+
+# New patch version
+hallmark cc add patch
 ```
 Manually adjust `CHANGELOG.md` content to make notes of new version change
 
